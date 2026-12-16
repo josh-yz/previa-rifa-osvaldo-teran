@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sorteo en vivo · Rifa solidaria por Osvaldo Terán</title>
+  <meta name="description" content="Hoy sorteamos los 7 premios de la rifa solidaria por Osvaldo Terán. Entra a esta página para la cuenta atrás y el link del live.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:title" content="Sorteo en vivo · Rifa por Osvaldo Terán">
+  <meta property="og:description" content="Hoy a las 20:00 sorteamos los 7 premios. Entra aquí para el link del live.">
+  <meta property="og:image" content="https://rifa-solidaria-osvaldo-teran.vercel.app/assets/afiche-rifa.jpg">
+  <meta name="theme-color" content="#102e72">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-state="loading">
+  <svg class="icon-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 5h18v5a2 2 0 0 0 0 4v5H3v-5a2 2 0 0 0 0-4V5Zm12 0v3m0 3v2m0 3v3"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3 20.5l1.4-4.7A8.5 8.5 0 1 1 20.5 11.6Z"/><path d="m8 7 2 3-1 1c1 2 2 3 4 4l1-1 3 1c-1 3-4 2-6 1-3-2-5-5-4-7l1-2Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  </svg>
+  <div class="notice" id="notice" hidden></div>
+
+  <header class="top">
+    <a class="brand" href="https://rifa-solidaria-osvaldo-teran.vercel.app/">
+      <span class="brand-name">Rifa solidaria</span>
+      <span class="brand-by">por Osvaldo Terán</span>
+    </a>
+    <span class="flags" aria-hidden="true">🇨🇱 🇨🇱 🇨🇱</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow" id="eyebrow">Sorteo en vivo</p>
+      <h1 id="title">Hoy se sortean<br>los 7 premios.</h1>
+      <p class="when" id="when">&nbsp;</p>
+
+      <div class="countdown" id="countdown" role="timer" aria-live="off">
+        <div class="unit" id="unit-d"><span class="num" id="d">0</span><span class="lbl">días</span></div>
+        <div class="unit"><span class="num" id="h">00</span><span class="lbl">horas</span></div>
+        <div class="unit"><span class="num" id="m">00</span><span class="lbl">min</span></div>
+        <div class="unit"><span class="num" id="s">00</span><span class="lbl">seg</span></div>
+      </div>
+
+      <div class="live-badge" id="live-badge" hidden><span class="dot"></span> En vivo ahora</div>
+
+      <div class="cta" id="cta">
+        <a class="btn btn-live" id="live-link" href="#" target="_blank" rel="noopener" hidden>
+          <span class="platform-dot" id="platform-dot"></span>
+          <span id="live-link-text">Ir al live</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <div class="pending" id="pending">
+          <p class="pending-title">El link del live aparecerá aquí.</p>
+          <p class="pending-sub">No necesitas recargar: la página se actualiza sola.</p>
+          <div class="platforms" aria-label="Posibles plataformas">
+            <span class="chip chip-facebook">Facebook</span>
+            <span class="chip chip-instagram">Instagram</span>
+            <span class="chip chip-tiktok">TikTok</span>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn-share" id="share" type="button">Compartir esta página</button>
+
+      <a class="showcase" href="#premios" aria-label="Ver los 7 premios">
+        <div class="showcase-track" aria-hidden="true">
+          <span style="--bg:#ffd42a"><img src="assets/recorte-01.webp" alt=""></span>
+          <span style="--bg:#a9cdf5"><img src="assets/recorte-02.webp" alt=""></span>
+          <span style="--bg:#ffb59e"><img src="assets/recorte-03.webp" alt=""></span>
+          <span style="--bg:#c3b8f2"><img src="assets/recorte-04.webp" alt=""></span>
+          <span style="--bg:#a8dcb4"><img src="assets/recorte-05.webp" alt=""></span>
+          <span style="--bg:#ffb3c1"><img src="assets/recorte-06.webp" alt=""></span>
+          <span style="--bg:#ffc46b"><img src="assets/recorte-07.webp" alt=""></span>
+          <span style="--bg:#ffd42a"><img src="assets/recorte-01.webp" alt=""></span>
+          <span style="--bg:#a9cdf5"><img src="assets/recorte-02.webp" alt=""></span>
+          <span style="--bg:#ffb59e"><img src="assets/recorte-03.webp" alt=""></span>
+          <span style="--bg:#c3b8f2"><img src="assets/recorte-04.webp" alt=""></span>
+          <span style="--bg:#a8dcb4"><img src="assets/recorte-05.webp" alt=""></span>
+          <span style="--bg:#ffb3c1"><img src="assets/recorte-06.webp" alt=""></span>
+          <span style="--bg:#ffc46b"><img src="assets/recorte-07.webp" alt=""></span>
+        </div>
+        <span class="showcase-label">Ver los 7 premios ↓</span>
+      </a>
+    </section>
+
+    <section class="prizes" id="premios" aria-labelledby="prizes-title">
+      <p class="prizes-kicker">7 premios · 1 sorteo</p>
+      <h2 id="prizes-title">Esto es lo que<br><span>se sortea hoy</span></h2>
+      <ol class="prize-grid">
+        <li class="prize-card" style="--bg:#ffd42a"><span class="prize-number" aria-hidden="true">1</span><div class="prize-copy"><span class="prize-cat">Para tu hogar</span><h3>Horno eléctrico</h3><p>60 litros</p></div><div class="prize-img"><img src="assets/recorte-01.webp" width="748" height="486" alt="Horno eléctrico de acero y negro"></div></li>
+        <li class="prize-card" style="--bg:#a9cdf5"><span class="prize-number" aria-hidden="true">2</span><div class="prize-copy"><span class="prize-cat">Para tu cocina</span><h3>Batería de cocina</h3><p>Acero inoxidable · 15 piezas</p></div><div class="prize-img"><img src="assets/recorte-02.webp" width="522" height="523" alt="Batería de ollas de acero inoxidable"></div></li>
+        <li class="prize-card" style="--bg:#ffb59e"><span class="prize-number" aria-hidden="true">3</span><div class="prize-copy"><span class="prize-cat">Para compartir</span><h3>Juego de vajillas</h3><p>60 piezas</p></div><div class="prize-img"><img src="assets/recorte-03.webp" width="746" height="451" loading="lazy" alt="Juego de vajillas turquesa"></div></li>
+        <li class="prize-card" style="--bg:#c3b8f2"><span class="prize-number" aria-hidden="true">4</span><div class="prize-copy"><span class="prize-cat">Un momento para ti</span><h3>Manicure y pedicura</h3><p>Completa, con esmaltado</p></div><div class="prize-img"><img src="assets/recorte-04.webp" width="571" height="522" loading="lazy" alt="Set de manicure y pedicura con esmaltes"></div></li>
+        <li class="prize-card" style="--bg:#a8dcb4"><span class="prize-number" aria-hidden="true">5</span><div class="prize-copy"><span class="prize-cat">Para la familia</span><h3>Canasta familiar</h3><p>+ Set de vasos</p></div><div class="prize-img"><img src="assets/recorte-05.webp" width="543" height="476" loading="lazy" alt="Canasta familiar con alimentos y set de vasos"></div></li>
+        <li class="prize-card" style="--bg:#ffb3c1"><span class="prize-number" aria-hidden="true">6</span><div class="prize-copy"><span class="prize-cat">Para celebrar</span><h3>Torta para 30 personas</h3><p>+ Bebida de 3 litros</p></div><div class="prize-img"><img src="assets/recorte-06.webp" width="562" height="453" loading="lazy" alt="Torta de crema y frutillas con bebida"></div></li>
+        <li class="prize-card" style="--bg:#ffc46b"><span class="prize-number" aria-hidden="true">7</span><div class="prize-copy"><span class="prize-cat">Para disfrutar</span><h3>Promo de sushi</h3><p>60 piezas + Bebida de 3 litros</p></div><div class="prize-img"><img src="assets/recorte-07.webp" width="552" height="479" loading="lazy" alt="Bandeja de sushi con bebida"></div></li>
+      </ol>
+      <p class="prizes-caption">Fotos referenciales. Consulta los detalles con la organización.</p>
+    </section>
+
+    <section id="participar" class="participate"><div class="participate-grid">
+      <div class="participate-copy">
+        <h2>¿Aún no tienes<br>tu número?<br><em>Todavía puedes sumarte.</em></h2>
+        <p>Solicita tus números antes del sorteo y conversemos por WhatsApp. Gracias por ser parte de esta cadena de apoyo para Osvaldo.</p>
+        <a class="direct-contact" href="https://wa.me/56944860633" target="_blank" rel="noopener noreferrer"><span><svg><use href="#i-wa"/></svg></span><div>¿Prefieres escribir directamente?<strong>+56 9 4486 0633 <span aria-hidden="true">↗</span></strong></div></a>
+      </div>
+      <form id="participation-form" class="participation-form">
+        <div class="ticket-body">
+        <div class="form-heading"><svg><use href="#i-ticket"/></svg><div><h3>Quiero sumarme</h3><p>Cada número es una ayuda.</p></div></div>
+        <label class="field-label" for="quantity">¿Con cuántos números participas?</label>
+        <div class="quantity-picker"><button type="button" id="quantity-minus" aria-label="Quitar un número">−</button><input id="quantity" name="quantity" type="number" min="1" max="1000" value="1" inputmode="numeric" required aria-describedby="quantity-hint"><button type="button" id="quantity-plus" aria-label="Agregar un número">+</button><span>número<span id="quantity-plural"></span></span></div>
+        <div class="quick-picks" role="group" aria-label="Cantidades rápidas"><button type="button" data-qty="1">1</button><button type="button" data-qty="3">3</button><button type="button" data-qty="5">5</button><button type="button" data-qty="10">10</button></div>
+        <p class="field-hint" id="quantity-hint">Valor por número: $2.000</p>
+        <label class="field-label" for="participant-name">Tu nombre <span>(opcional)</span></label>
+        <input class="text-field" type="text" id="participant-name" name="name" maxlength="80" autocomplete="given-name" placeholder="¿Cómo te llamas?">
+        <label class="field-label" for="preferred-numbers">¿Tienes números en mente? <span>(opcional)</span></label>
+        <input class="text-field" type="text" id="preferred-numbers" name="numbers" maxlength="120" placeholder="Por ejemplo: 15, 28, 42" aria-describedby="availability-note">
+        <p class="availability-note" id="availability-note"><svg><use href="#i-check"/></svg> La organización confirmará la disponibilidad y el pago por WhatsApp.</p>
+        </div>
+        <div class="ticket-stub"><span class="ticket-notch"></span><span class="ticket-notch"></span>
+        <div class="form-total"><div><span>Llevas</span><strong id="ticket-count">1 número</strong></div><div><span>Tu aporte</span><strong id="total-amount" aria-live="polite">$2.000</strong></div></div>
+        <button class="button button-navy submit-button" type="submit"><svg><use href="#i-wa"/></svg> Solicitar por WhatsApp <svg><use href="#i-arrow"/></svg></button>
+        <p class="form-footnote">Se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+        <p class="form-error" id="form-error" role="alert"></p>
+        </div>
+      </form>
+    </div></section>
+  </main>
+
+  <footer class="foot">
+    <p>Gracias por apoyar la operación de Osvaldo Terán. 💛</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" hidden>Hay una nueva versión. Actualizando…</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
