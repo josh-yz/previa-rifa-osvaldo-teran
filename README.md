@@ -10,7 +10,7 @@ Edita `config.json` y súbelo. Las páginas abiertas lo leen cada 15 segundos y 
 
 ```json
 {
-  "liveAt": "2026-12-16T20:00:00-03:00",
+  "liveAt": "2026-12-16T21:00:00-03:00",
   "platform": "zoom",
   "liveUrl": "https://zoom.us/j/…",
   "meetingId": "123 4567 8901",
