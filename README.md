@@ -11,8 +11,10 @@ Edita `config.json` y súbelo. Las páginas abiertas lo leen cada 15 segundos y 
 ```json
 {
   "liveAt": "2026-12-16T20:00:00-03:00",
-  "platform": "facebook",
-  "liveUrl": "https://…",
+  "platform": "zoom",
+  "liveUrl": "https://zoom.us/j/…",
+  "meetingId": "123 4567 8901",
+  "passcode": "…",
   "ended": false,
   "notice": ""
 }
@@ -21,8 +23,10 @@ Edita `config.json` y súbelo. Las páginas abiertas lo leen cada 15 segundos y 
 | Campo | Qué hace |
 | --- | --- |
 | `liveAt` | Fecha y hora del live (hora de Chile, deja el `-03:00`). Mueve la cuenta atrás y el cierre del formulario. |
-| `platform` | `facebook`, `instagram`, `tiktok` o `youtube`. Cambia el texto del botón. |
+| `platform` | `zoom`, `facebook`, `instagram`, `tiktok` o `youtube`. Cambia el texto del botón. |
 | `liveUrl` | Link del live. Si está vacío se muestra "El link del live aparecerá aquí". |
+| `meetingId` | (Zoom, opcional) ID de la reunión, se muestra bajo el botón. |
+| `passcode` | (Zoom, opcional) Código de acceso, se muestra bajo el botón. |
 | `ended` | `true` cuando termine: muestra "Sorteo finalizado" y el botón pasa a "Ver la grabación". |
 | `notice` | Aviso opcional en una franja roja arriba de la página. |
 

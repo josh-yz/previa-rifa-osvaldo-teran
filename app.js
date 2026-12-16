@@ -18,6 +18,7 @@
     instagram: "Instagram",
     tiktok: "TikTok",
     youtube: "YouTube",
+    zoom: "Zoom",
   };
 
   const $ = (id) => document.getElementById(id);
@@ -34,6 +35,13 @@
     linkText: $("live-link-text"),
     dot: $("platform-dot"),
     pending: $("pending"),
+    pendingTitle: $("pending-title"),
+    platforms: $("platforms"),
+    meeting: $("meeting"),
+    meetingId: $("meeting-id"),
+    meetingIdRow: $("meeting-id-row"),
+    meetingPass: $("meeting-pass"),
+    meetingPassRow: $("meeting-pass-row"),
     share: $("share"),
     toast: $("toast"),
   };
@@ -116,6 +124,28 @@
       el.pending.hidden = false;
     }
     el.link.dataset.platform = name;
+    el.link.dataset.key = key;
+
+    // Si ya se sabe la plataforma, mostrar sólo esa
+    el.pendingTitle.textContent = name
+      ? `El link de ${name} aparecerá aquí.`
+      : "El link del live aparecerá aquí.";
+    if (name) {
+      el.platforms.innerHTML = "";
+      const chip = document.createElement("span");
+      chip.className = `chip chip-${key}`;
+      chip.textContent = name;
+      el.platforms.appendChild(chip);
+    }
+
+    // Datos de la reunión (Zoom): ID y código, si están en config.json
+    const meetingId = String(config.meetingId || "").trim();
+    const passcode = String(config.passcode || "").trim();
+    el.meetingId.textContent = meetingId;
+    el.meetingIdRow.hidden = !meetingId;
+    el.meetingPass.textContent = passcode;
+    el.meetingPassRow.hidden = !passcode;
+    el.meeting.hidden = !(key === "zoom" && url);
 
     if (config.notice) {
       el.notice.textContent = config.notice;
@@ -146,6 +176,8 @@
       el.title.innerHTML = "¡Gracias por<br>ayudar!";
       el.badge.hidden = true;
       el.linkText.textContent = name ? `Ver la grabación en ${name}` : "Ver la grabación";
+      // Una reunión de Zoom no queda grabada en el mismo link
+      if (el.link.dataset.key === "zoom") { el.link.hidden = true; el.meeting.hidden = true; }
       document.title = "Sorteo finalizado · Rifa solidaria";
     } else {
       el.eyebrow.textContent = "Sorteo en vivo";

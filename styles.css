@@ -184,6 +184,7 @@ body[data-state="live"] .btn-live {
 .platform-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--navy); flex: none; }
 .platform-dot.facebook { background: #1877f2; }
 .platform-dot.instagram { background: linear-gradient(45deg, #f9ce34, #ee2a7b, #6228d7); }
+.platform-dot.zoom { background: #2d8cff; box-shadow: 0 0 0 2px #fff; }
 .platform-dot.tiktok { background: #111; box-shadow: -2px 0 0 #25f4ee, 2px 0 0 #fe2c55; }
 
 .pending {
@@ -436,6 +437,15 @@ body[data-state="ended"] .participate { display: none; }
   box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
   z-index: 10;
 }
+
+/* ---------- Datos de la reunión (Zoom) ---------- */
+.meeting { max-width: 440px; margin: 18px auto 0; }
+.meeting-hint { margin: 0; font-size: 14px; color: rgba(255, 255, 255, .8); }
+.meeting-data { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 14px 0 0; }
+.meeting-data > div { background: rgba(255, 255, 255, .1); border-radius: 12px; padding: 8px 16px; }
+.meeting-data dt { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--yellow-soft); }
+.meeting-data dd { margin: 0; font-family: var(--display); font-size: 22px; letter-spacing: .04em; user-select: all; }
+.chip-zoom { background: #2d8cff; }
 
 [hidden] { display: none !important; }
 

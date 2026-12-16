@@ -56,14 +56,22 @@
           <span aria-hidden="true">→</span>
         </a>
         <div class="pending" id="pending">
-          <p class="pending-title">El link del live aparecerá aquí.</p>
+          <p class="pending-title" id="pending-title">El link del live aparecerá aquí.</p>
           <p class="pending-sub">No necesitas recargar: la página se actualiza sola.</p>
-          <div class="platforms" aria-label="Posibles plataformas">
+          <div class="platforms" id="platforms" aria-label="Plataforma del live">
             <span class="chip chip-facebook">Facebook</span>
             <span class="chip chip-instagram">Instagram</span>
             <span class="chip chip-tiktok">TikTok</span>
           </div>
         </div>
+      </div>
+
+      <div class="meeting" id="meeting" hidden>
+        <p class="meeting-hint" id="meeting-hint">Se abrirá la app de Zoom. Si no la tienes, puedes entrar desde el navegador.</p>
+        <dl class="meeting-data" id="meeting-data">
+          <div id="meeting-id-row" hidden><dt>ID de reunión</dt><dd id="meeting-id"></dd></div>
+          <div id="meeting-pass-row" hidden><dt>Código de acceso</dt><dd id="meeting-pass"></dd></div>
+        </dl>
       </div>
 
       <button class="btn-share" id="share" type="button">Compartir esta página</button>
